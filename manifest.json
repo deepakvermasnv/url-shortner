@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Dotcom URL Shortener",
+  "version": "1.0.0",
+  "description": "Shortens URLs by removing everything after .com.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Dotcom URL Shortener"
+  }
+}

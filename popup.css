@@ -1,0 +1,52 @@
+:root {
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  width: 320px;
+  background: #f7f8fa;
+}
+
+main {
+  padding: 16px;
+  display: grid;
+  gap: 8px;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+label {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+input,
+button {
+  font-size: 14px;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #c6cad0;
+}
+
+button {
+  border: none;
+  background: #1b73e8;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #165fbe;
+}
+
+#statusMessage {
+  min-height: 16px;
+  margin: 0;
+  font-size: 12px;
+  color: #4f5b67;
+}
