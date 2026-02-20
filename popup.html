@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dotcom URL Shortener</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Dotcom URL Shortener</h1>
+      <label for="inputUrl">Paste URL</label>
+      <input id="inputUrl" type="url" placeholder="https://example.com/path?query=1" />
+      <button id="shortenButton" type="button">Shorten URL</button>
+
+      <label for="outputUrl">Shortened URL</label>
+      <input id="outputUrl" type="text" readonly />
+      <p id="statusMessage" role="status" aria-live="polite"></p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
